@@ -5,71 +5,71 @@ logo Kopastra :
 
 Tampilkan bagian-bagian berikut di halaman utama:
 
-1. Tentang GPH 
+1. Tentang Kopastra 
 
- tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/DKM/blob/main/masjid.jpg?raw=true
+ tambahkan gambar di sebelah kanan : 
 
 2. Struktur Keanggotaan
 
 KA' KOORDINATOR : M. Dhaif Kusyu Nur H.
  Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @dhaiif._
+Link Instagram : https://www.instagram.com/dhaiif._/
 
 PEMANGKU ADAT : M. DZAKY AMMAR
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @dzakmarr
+Link Instagram : https://www.instagram.com/dzakmarr/
 
 URUSAN KESEKRETARIATAN : MUHAMMAD DZAKY AL FAIRY
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @dzaaaaaky
+Link Instagram : https://www.instagram.com/dzaaaaaky/
 
 URUSAN KEUANGAN : NAFIS HERZA IMANI YUSUF
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @nafisherza_
+Link Instagram : https://www.instagram.com/nafisherza_/
 
 KETUA ANDALAN KOORDINATOR URUSAN LATIHAN : MUHAMMAD ISYAN ARYASATYA
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @isyanzzz_
+Link Instagram : https://www.instagram.com/isyanzzz_/
 
 Ankulat : M. Fatih Radeafala
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @hi.fatihhh
+Link Instagram : https://www.instagram.com/hi.fatihhh/
 
 Ankulat : Daffa' Hanif Amrullah
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @_daffahnif
+Link Instagram : https://www.instagram.com/_daffahnif/
 
 Ankulat : Ahmad Dzakwan Alify Zayyin
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @alifyzyyin_
+Link Instagram : https://www.instagram.com/alifyzyyin_/
 
-Ankulat : M. Dlaki Nafil
+Ankulat : M. Dzaki Nafil
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @zacknaf_
+Link Instagram : https://www.instagram.com/zacknaf_/
 
 KETUA ANDALAN KOORDINATOR URUSAN PERLENGKAPAN : NABIL AMRU ANDHARA HAMID
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @nabilamru_/
+Link Instagram : https://www.instagram.com/nabilamru_/
 
 Ankuperkap : Rizqullah Ilham Fathoni
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @hrizilfath
+Link Instagram : https://www.instagram.com/rizilfath/
 
 Ankuperkap : Faith Jadda Fillah
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @faithnonchalant
+Link Instagram : https://www.instagram.com/faithnonchalant/
 
 Ankuperkap : M. Afzaal Fazl Naim
 Foto : 
