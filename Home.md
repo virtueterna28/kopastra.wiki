@@ -124,6 +124,8 @@ Link Instagram : https://www.instagram.com/haidar.fz_/
 3. Tambahkan media sosial seperti 
 Instagram 
 Link: https://www.instagram.com/kopastraofficial/
+Tiktok:
+https://www.tiktok.com/@kopastraofficial
 
 Ubahlah logo media sosial pada bagian media sosial instagram : https://i.ibb.co.com/SXfnj442/ig.png 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas GPH (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
