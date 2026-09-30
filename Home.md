@@ -1,7 +1,7 @@
-Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Kopastra ", sebuah Organisasi kepramukaan sekolah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo GPH, buat image slider di bagian home page bagian header dengan image berikut :
+Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Kopastra ", sebuah Organisasi kepramukaan sekolah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo kopastra, buat image slider di bagian home page bagian header dengan image berikut :
 
 
-logo Kopastra : 
+logo Kopastra : https://github.com/virtueterna28/kopastra/blob/main/kopastra.jpg?raw=true
 
 Tampilkan bagian-bagian berikut di halaman utama:
 
@@ -73,53 +73,53 @@ Link Instagram : https://www.instagram.com/faithnonchalant/
 
 Ankuperkap : M. Afzaal Fazl Naim
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @afzaall_
+Link Instagram : https://www.instagram.com/afzaall_/
 
 Ankuperkap : Moch. Fathir Bintang Ananta.
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @ptirr21
+Link Instagram : https://www.instagram.com/ptirr21/
 
 KETUA ANDALAN KOORDINATOR URUSAN SENI : ARKA ASYRAF RASYADAN
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @arkasyraf/
+Link Instagram : https://www.instagram.com/arkasyraf/
 
 Ankukasi : Nur Habibie Yusuf Ibrahim
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @habibieeibrahim
+Link Instagram : https://www.instagram.com/habibieeibrahim/
 
 Ankukasi : Rayandi Airawan Sukmawardana
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @r.ayand
+Link Instagram : https://www.instagram.com/r.ayand/
 
 Ankukasi :  Dzaky Ghaisan Susanto
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @dzaky_gss
+Link Instagram : https://www.instagram.com/dzaky_gss/
 
 KETUA ANDALAN KOORDINATOR URUSAN STEP : M. ANIS MUWAFFAQ SIDDIK
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @aniessmfq_
+Link Instagram : https://www.instagram.com/aniessmfq_/
 
 Ankustep : Muhammad Denzel Abrisam
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @dennnnz._
+Link Instagram : https://www.instagram.com/dennnnz._/
 
 Ankustep : Attariq Haidar Rasyidih
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @rsydiin_
+Link Instagram : https://www.instagram.com/rsydiin_/
 
 Ankustep : Muhammad Haidar Faiz
 Foto : 
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @haidar.fz_
+Link Instagram : https://www.instagram.com/haidar.fz_/
 
 3. Tambahkan media sosial seperti 
 Instagram 
