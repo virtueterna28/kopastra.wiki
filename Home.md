@@ -1,4 +1,4 @@
-Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Kopastra ", sebuah Organisasi kepramukaan sekolah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo kopastra, buat image slider di bagian home page bagian header dengan image berikut :
+" Kopastra ", sebuah Organisasi kepramukaan sekolah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo kopastra, buat image slider di bagian home page bagian header dengan image berikut :
 
 https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
 https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05370.jpg?raw=true
